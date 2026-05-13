@@ -1,0 +1,173 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Stock Homecenter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>HOMEcenter</h1>
+        <p>Sistema Inteligente de Control de Stock</p>
+    </header>
+
+    <main>
+
+        <div class="contenedor">
+
+            <div class="card">
+
+                <h2>Inventario General</h2>
+
+                <table>
+
+                    <tr>
+                        <th>Producto</th>
+                        <th>Stock</th>
+                        <th>Vendidos</th>
+                        <th>Acumulado</th>
+                        <th>Estado</th>
+                    </tr>
+
+                    <!-- 30 productos -->
+
+                    <tr>
+                        <td>Taladro</td>
+                        <td><input type="number" id="s1"></td>
+                        <td><input type="number" id="v1"></td>
+                        <td id="a1"></td>
+                        <td id="e1"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Martillo</td>
+                        <td><input type="number" id="s2"></td>
+                        <td><input type="number" id="v2"></td>
+                        <td id="a2"></td>
+                        <td id="e2"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Pintura</td>
+                        <td><input type="number" id="s3"></td>
+                        <td><input type="number" id="v3"></td>
+                        <td id="a3"></td>
+                        <td id="e3"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Cemento</td>
+                        <td><input type="number" id="s4"></td>
+                        <td><input type="number" id="v4"></td>
+                        <td id="a4"></td>
+                        <td id="e4"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Tornillos</td>
+                        <td><input type="number" id="s5"></td>
+                        <td><input type="number" id="v5"></td>
+                        <td id="a5"></td>
+                        <td id="e5"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Brochas</td>
+                        <td><input type="number" id="s6"></td>
+                        <td><input type="number" id="v6"></td>
+                        <td id="a6"></td>
+                        <td id="e6"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Escaleras</td>
+                        <td><input type="number" id="s7"></td>
+                        <td><input type="number" id="v7"></td>
+                        <td id="a7"></td>
+                        <td id="e7"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Bombillos</td>
+                        <td><input type="number" id="s8"></td>
+                        <td><input type="number" id="v8"></td>
+                        <td id="a8"></td>
+                        <td id="e8"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Cables</td>
+                        <td><input type="number" id="s9"></td>
+                        <td><input type="number" id="v9"></td>
+                        <td id="a9"></td>
+                        <td id="e9"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Llaves</td>
+                        <td><input type="number" id="s10"></td>
+                        <td><input type="number" id="v10"></td>
+                        <td id="a10"></td>
+                        <td id="e10"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Pisos</td>
+                        <td><input type="number" id="s11"></td>
+                        <td><input type="number" id="v11"></td>
+                        <td id="a11"></td>
+                        <td id="e11"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Puertas</td>
+                        <td><input type="number" id="s12"></td>
+                        <td><input type="number" id="v12"></td>
+                        <td id="a12"></td>
+                        <td id="e12"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Ventanas</td>
+                        <td><input type="number" id="s13"></td>
+                        <td><input type="number" id="v13"></td>
+                        <td id="a13"></td>
+                        <td id="e13"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Tuberías</td>
+                        <td><input type="number" id="s14"></td>
+                        <td><input type="number" id="v14"></td>
+                        <td id="a14"></td>
+                        <td id="e14"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Lavamanos</td>
+                        <td><input type="number" id="s15"></td>
+                        <td><input type="number" id="v15"></td>
+                        <td id="a15"></td>
+                        <td id="e15"></td>
+                    </tr>
+
+                </table>
+
+                <button onclick="calcularStock()">
+                    Calcular Stock
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
